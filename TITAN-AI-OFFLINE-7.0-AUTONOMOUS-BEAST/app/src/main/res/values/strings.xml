@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titan_accessibility_description">إجراءات تنقل يدوية بموافقة المستخدم. لا يقرأ TITAN نصوص الشاشة أو كلمات المرور ولا ينفذ إجراءات خفية.</string>
+</resources>
